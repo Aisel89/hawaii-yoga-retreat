@@ -3,7 +3,7 @@ name: Build and Push Docker Image
 on:
   push:
     branches:
-      - main
+      - hawaii-yoga-retreat-website-6764952727766694470
 
 jobs:
   docker:
